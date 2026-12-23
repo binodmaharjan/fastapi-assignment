@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "name": "Ram",
+        "email": "ram@gmail.com",
+        "age": 21,
+        "faculty": "Computer Engineering",
+        "marks": 85
+    },
+    {
+        "id": 2,
+        "name": "Sita",
+        "email": "sita@gmail.com",
+        "age": 22,
+        "faculty": "Information Technology",
+        "marks": 90
+    },
+    {
+        "id": 3,
+        "name": "Hari",
+        "email": "hari@gmail.com",
+        "age": 20,
+        "faculty": "Computer Engineering",
+        "marks": 75
+    }
+]
