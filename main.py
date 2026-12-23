@@ -17,7 +17,7 @@ def read_students():
 # GET: Retrieve all students
 @app.get("/students")
 def get_users():
-    users = read_users()
+    users = read_students()
     return users
 
 # TODO 2: Write students into JSON
